@@ -29,7 +29,7 @@ To push out a new release:
 1. Update version number on website
 1. Prepare for next release
 
-    Incrementing the version number on first line of `dna.js` and snych to the repository.
+    Increment the version number on first line of `dna.js` and snych with the repository.
 
         $ git diff
         $ git push
