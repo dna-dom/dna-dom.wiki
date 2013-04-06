@@ -19,7 +19,7 @@ To push out a new release:
 
 1. Lay down new tags
 
-    Replace _[VERSION]_ below with the new version number (example: **v1.4**).
+    Replace _[VERSION]_ below with the new version number (example: **v1.4**).  (And, use **Beta release** instead of **GA release** for now.)
 
         $ git tag -a [VERSION] -m "GA release"
         $ git tag -af current -m "Current stable release"
