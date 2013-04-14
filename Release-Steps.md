@@ -33,3 +33,6 @@ To push out a new release:
 
         $ git diff
         $ git push
+
+1. Minify
+http://www.freeformatter.com/javascript-minifier.html
