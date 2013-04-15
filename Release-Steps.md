@@ -1,5 +1,10 @@
 To push out a new release:
 
+1. Minify
+
+        http://closure-compiler.appspot.com/home
+        // dna.min.js ~~ v0.2 (beta) ~~ dnajs.org/license.html
+
 1. Synch
 
         $ git pull
@@ -33,6 +38,3 @@ To push out a new release:
 
         $ git diff
         $ git push
-
-1. Minify
-http://www.freeformatter.com/javascript-minifier.html
