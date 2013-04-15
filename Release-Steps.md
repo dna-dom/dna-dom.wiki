@@ -1,10 +1,5 @@
 To push out a new release:
 
-1. Minify
-
-        http://closure-compiler.appspot.com/home
-        // dna.min.js ~~ v0.2 (beta) ~~ dnajs.org/license.html
-
 1. Synch
 
         $ git pull
@@ -16,11 +11,15 @@ To push out a new release:
 
     Increment the last version listed to obtain the new version (example: **v1.3** --> **v1.4**)
 
-1. Verify
+1. Minify
 
-        $ curl https://raw.github.com/dnajs/dna.js/current/dna.js | head -1
+    Double click the `minify.sh.command` file or run it from the command line:
 
-    Check that code correctly states the new version.
+        $./minify.sh.command
+
+    Verify the version numbers are correct and checkin the minified version:
+
+        $ git push
 
 1. Lay down new tags
 
@@ -31,7 +30,6 @@ To push out a new release:
         $ git remote
         $ git push origin --tags
 
-1. Update version number on website
 1. Prepare for next release
 
     Increment the version number on first line of `dna.js` and snych with the repository.
