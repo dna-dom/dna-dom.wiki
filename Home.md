@@ -7,5 +7,5 @@ See: [dnajs.org](http://dnajs.org)
 Mailing list: [dnajs-contributors](https://groups.google.com/forum/?fromgroups#!forum/dnajs-contributors)
 
 Pages:
-* [Release Notes](Release-Notes)
-* [Release Steps](Release-Steps)
+* [Release Notes](wiki/Release-Notes)
+* [Release Steps](wiki/Release-Steps)
