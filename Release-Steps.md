@@ -9,7 +9,7 @@ To push out a new release:
 
         $ git tag
 
-    Increment the last version listed to obtain the new version (example: **v1.3** --> **v1.4**)
+    Increment the last version listed to obtain the new version (example: **v1.7.3** --> **v1.7.4**)
 
 1. Minify
 
@@ -23,7 +23,7 @@ To push out a new release:
 
 1. Lay down new tags
 
-    Replace _[VERSION]_ below with the new version number (example: **v1.4**).  (And, use **Beta release** instead of **GA release** for now.)
+    Replace _[VERSION]_ below with the new version number (example: **v1.7.4**).  (And, use **Beta release** instead of **GA release** for now.)
 
         $ git tag -a [VERSION] -m "GA release"
         $ git tag -af current -m "Current stable release"
