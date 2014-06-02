@@ -8,4 +8,3 @@ Mailing list: [dnajs-contributors](https://groups.google.com/forum/?fromgroups#!
 
 Pages:
 * [Release Notes](wiki/Release-Notes)
-* [Release Steps](wiki/Release-Steps)
