@@ -1,3 +1,7 @@
+**v0.1.6 (beta)** &mdash; July 7, 2014
+* Support for mutating values in sub-templates (embedded arrays)
+<br><br>
+
 **v0.1.5 (beta)** &mdash; June 3, 2014
 * Support for simple arrays (arrays of literals)
 * Support numeric and boolean fields
