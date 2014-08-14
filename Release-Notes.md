@@ -1,5 +1,20 @@
+**v0.2.2 (beta)** &mdash; August 10, 2014
+* Rewrite of processing to replace various classes with a single map at data().dnaRules
+* Support for using data to set node properties (selected, disabled, checked)
+<br><br>
+
+**v0.2.1 (beta)** &mdash; July 21, 2014
+* New method dna.mutateAll() to refresh all clones
+* New method dna.bye() to remove clone on click event
+<br><br>
+
+**v0.2.0 (beta)** &mdash; July 14, 2014
+* New method dna.getModel() to retrieve data for clone
+* Velvety smooth slide fade effect
+<br><br>
+
 **v0.1.6 (beta)** &mdash; July 7, 2014
-* Support for mutating values in sub-templates (embedded arrays)
+* Support for mutating values in sub-templates (array loops)
 <br><br>
 
 **v0.1.5 (beta)** &mdash; June 3, 2014
@@ -8,7 +23,7 @@
 <br><br>
 
 **v0.1.4 (beta)** &mdash; February 6, 2014
-* Support for array field sub-templates (objects containing arrays)
+* Support for sub-templates (array loops)
 <br><br>
 
 **v0.1.3 (beta)** &mdash; October 6, 2013
@@ -16,7 +31,7 @@
 <br><br>
 
 **v0.1.2 (beta)** &mdash; September 23, 2013
-* Information added for http://plugins.jquery.com/dna/
+* Information added for jQuery plugin catalog
 <br><br>
 
 **v0.1.1 (beta)** &mdash; September 11, 2013
