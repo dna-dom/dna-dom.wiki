@@ -1,5 +1,5 @@
 **v0.2.2 (beta)** &mdash; August 10, 2014
-* Rewrite of processing to replace various classes with a single map at data().dnaRules
+* Rewrite of processing to replace various classes with a single map
 * Support for using data to set node properties (selected, disabled, checked)
 <br><br>
 
