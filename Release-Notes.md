@@ -1,15 +1,22 @@
+**v0.2.3 (beta)** &mdash; August 18, 2014
+* New method `dna.cloneSubTemplate()` to push onto an array loop
+* Initialization callback feature (`data-dna-init=func`)
+* Support for events: keyup, keydown, keypress, and enter key
+* Fix to update data model for `dna.destroy()` of a sub-template (array loop)
+<br><br>
+
 **v0.2.2 (beta)** &mdash; August 10, 2014
 * Rewrite of processing to replace various classes with a single map
-* Support for using data to set node properties (selected, disabled, checked)
+* Support for using data to set node properties (`selected`, `disabled`, `checked`)
 <br><br>
 
 **v0.2.1 (beta)** &mdash; July 21, 2014
-* New method dna.mutateAll() to refresh all clones
-* New method dna.bye() to remove clone on click event
+* New method `dna.mutateAll()` to refresh all clones
+* New method `dna.bye()` to remove clone on click event
 <br><br>
 
 **v0.2.0 (beta)** &mdash; July 14, 2014
-* New method dna.getModel() to retrieve data for clone
+* New method `dna.getModel()` to retrieve data for clone
 * Velvety smooth slide fade effect
 <br><br>
 
@@ -35,7 +42,7 @@
 <br><br>
 
 **v0.1.1 (beta)** &mdash; September 11, 2013
-* Convert to id for template name
+* Convert to `id` for template name
 <br><br>
 
 **v0.1.0 (beta)** &mdash; September 4, 2013
