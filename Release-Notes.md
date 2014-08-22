@@ -1,3 +1,7 @@
+**v0.2.4 (beta)** &mdash; August 21, 2014
+* Support for initialization callback functions
+<br><br>
+
 **v0.2.3 (beta)** &mdash; August 18, 2014
 * New method `dna.cloneSubTemplate()` to push onto an array loop
 * Initialization callback feature (`data-dna-init=func`)
