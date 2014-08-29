@@ -1,3 +1,15 @@
+**v0.2.7 (beta)** &mdash; August 28, 2014
+* Functions for data-dna-init added to runInitializers()
+<br><br>
+
+**v0.2.6 (beta)** &mdash; August 26, 2014
+* Support for jquery methods in initializers
+<br><br>
+
+**v0.2.5 (beta)** &mdash; August 24, 2014
+* Fix to not double apply initializers on template before cloning
+<br><br>
+
 **v0.2.4 (beta)** &mdash; August 21, 2014
 * Support for initialization callback functions
 <br><br>
