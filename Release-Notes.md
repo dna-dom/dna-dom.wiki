@@ -1,13 +1,13 @@
 **v0.2.8 (beta)** &mdash; September 1, 2014
-* Attribute data-dna-init renamed to data-dna-setup
+* Attribute `data-dna-init` renamed to `data-dna-setup`
 <br><br>
 
 **v0.2.7 (beta)** &mdash; August 28, 2014
-* Functions for data-dna-init added to runInitializers()
+* Functions for `data-dna-init` added to `runInitializers()`
 <br><br>
 
 **v0.2.6 (beta)** &mdash; August 26, 2014
-* Support for jquery methods in initializers
+* Support for jQuery methods in initializers
 <br><br>
 
 **v0.2.5 (beta)** &mdash; August 24, 2014
