@@ -1,3 +1,7 @@
+**v0.2.9 (beta)** &mdash; September 3, 2014
+* Fix for overriding `display` CSS of `span` templates
+<br><br>
+
 **v0.2.8 (beta)** &mdash; September 1, 2014
 * Attribute `data-dna-init` renamed to `data-dna-setup`
 <br><br>
