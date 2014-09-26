@@ -1,3 +1,9 @@
+**v0.3.0 (beta)** &mdash; September 24, 2014
+* Shorter data attribute names (`data-dna-click` &rarr; `data-click` )
+* Support for separators, such as "," and "and"
+* Fix for error when adding a clone to an empty sub-template
+<br><br>
+
 **v0.2.9 (beta)** &mdash; September 3, 2014
 * Fix for overriding `display` CSS of `span` templates
 <br><br>
