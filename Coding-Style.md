@@ -1,0 +1,40 @@
+### Example code
+```javascript
+app.hello = {
+   // Hello module
+   selector: '.help-me',  //this is an end-of-line comment
+   show: function(event) {
+      function hello() { console.log('Hello!'); }
+      var map = { code: 'account-name', displayLabel: 'Account Name' };  //example map
+      var prices = [7.95, 12.95, 7.95];  //example array
+      var msg = $(event.target).data('msg');
+      $('#msg').text(msg).show().fadeOut(2000);
+      },
+   setup: function() {
+      $(app.help.selector).click(app.help.show);
+      }
+   };
+```
+
+### Indentation
+In theory, the tab character is clearly better than spaces for indentation.  A tab is semantically correct since one tab represents one level of logical indentation.  Spaces, on the other hand, are misleading and arbitrary since multiple spaces correspond to a single level of indentation.  Tabs also avoid the issue of forcing all developers to use the same amount of space to indicate a level of indentation.  However, tabs are quite problematic in practice for two stubborn tactical reasons.
+
+Problems with tabs:
+
+* Many developers will still try to use spaces for indentation (wrong!) and tabs for alignment (wrong!)
+* Tabs are displayed by many tools (such as browsers and diff tools) as eight spaces, which wastes valuable screen real estate
+
+As a practical matter, unfortunately, spaces are the way to go.
+
+The number of spaces should be:
+
+1. The minimum number of spaces possible in order to conserve screen real estate
+2. At least enough space to make the indentation obvious enough that no extra cognitive brain power has to be wasted figuring out the indentation level for a block of code.
+
+| Indentation | Trivial Nesting | Normal Nesting  | Crazy Nesting   | Result        |
+|-------------|-----------------|-----------------|-----------------|---------------|
+| 1 space     | Difficult       | Get out a ruler | Get out a ruler | Fails rule #2 |
+| 2 spaces    | Easy            | Difficult       | Get out a ruler | Fails rule #2 |
+| 3 spaces    | Easy            | Easy            | Difficult       | *Correct*     |
+| 4 spaces    | Easy            | Easy            | Refactor!       | Fails rule #1 |
+| 5 spaces    | Easy            | Easy            | Refactor!       | Fails rule #1 |
