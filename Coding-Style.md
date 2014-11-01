@@ -19,11 +19,27 @@ app.hello = {
 Objective:
 Compact up to the points where it diminishes readability or aesthetics.
 
+### No unnamed callbacks
+It's not immediately obvious what the callback does for the click event below:
+```javascript
+$('.maps').click(function() {
+  $(this).closest('.maps').find('.map:hidden:first').slideDown();
+  });
+```
+A named function makes the callback self-documenting (and is more pleasing on the eyes):
+```javascript
+function revealNextMap() {
+   $(this).closest('.maps').find('.map:hidden:first').slideDown();
+   }
+$('.maps').click(revealNextMap);
+```
+
 | Style | Code | Details |
 |-------|------|---------|
-| *URL* | `http://dnajs.org/rest/book/list?author-name=Sue` | URLs are visible to all, so path and parameter keys are all lowercase to look more natural (camelCase and underscores are unfamiliar to non-developers) |
+| *URL* | `http://dnajs.org/rest/book/list?author-name=Sue` | URLs are visible to all, so path and parameter keys are all lowercase to look more natural (camelCase and underscores are unfamiliar creatures to non-developers).  Likewise, the word "index" is taboo in URLs. |
 | *Indentation* | 3 spaces | It's optimal (see note #1). |
-| *Function* | `function hello() { console.log('Hi'); }` | Single line function definitions are ok. |
+| *Line length* | Max 100 characters | Seems reasonable - not a hard limit. |
+| *Function* | `function hi() { console.log('Hi'); }` | Single line function definitions are ok. |
 | *Array* | `[3, 7, 21]` | Compact, yet readable. |
 | *Map or object* | `{ code: 'book-title', displayLabel: 'Book Title' }` | Spaces inside curly braces for consistency with functions.  Keys are unquoted, camelCase. |
 
