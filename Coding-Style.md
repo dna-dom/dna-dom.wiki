@@ -21,14 +21,14 @@ Compact up to the points where it diminishes readability or aesthetics.
 
 | Style | Code | Details |
 |-------|------|---------|
-| URL | `http://dnajs.org/rest/book/list?author-name=Sue` | URLs are visible to all, so path and parameter keys are all lowercase to look more natural (camelCase and underscores are unfamiliar to non-developers) |
-| Indentation | 3 spaces | It's optimal (see note #1). |
-| Function | `function hello() { console.log('Hi'); }` | Single line function definitions are ok. |
-| Array | `[3, 7, 21]` | Compact, yet readable. |
-| Map or object | `{ code: 'book-title', displayLabel: 'Book Title' }` | Spaces inside curly braces for consistency with functions.  Keys are unquoted, camelCase. |
+| *URL* | `http://dnajs.org/rest/book/list?author-name=Sue` | URLs are visible to all, so path and parameter keys are all lowercase to look more natural (camelCase and underscores are unfamiliar to non-developers) |
+| *Indentation* | 3 spaces | It's optimal (see note #1). |
+| *Function* | `function hello() { console.log('Hi'); }` | Single line function definitions are ok. |
+| *Array* | `[3, 7, 21]` | Compact, yet readable. |
+| *Map or object* | `{ code: 'book-title', displayLabel: 'Book Title' }` | Spaces inside curly braces for consistency with functions.  Keys are unquoted, camelCase. |
 
 ### Note #1: Indentation
-The tab character is clearly better than spaces for indentation.  A tab is semantically correct since one tab represents one level of logical indentation.  Spaces, on the other hand, are misleading and arbitrary since multiple spaces correspond to a single level of indentation.  Tabs also avoid the issue of forcing all developers to use the same amount of space to indicate a level of indentation.  However, tabs are problematic in practice for two stubborn tactical reasons.
+The tab character is clearly better than spaces for indentation.  A tab is semantically correct since one tab represents one level of logical indentation.  Spaces, on the other hand, are misleading and arbitrary since multiple spaces correspond to a single level of indentation.  Tabs also enable developers to configure their IDEs to display indentation size for their personal preference.  However, tabs are problematic in practice for two stubborn tactical reasons.
 
 Problems with tabs:
 
