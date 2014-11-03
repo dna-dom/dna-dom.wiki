@@ -1,3 +1,9 @@
+**v0.3.1 (beta)** &mdash; November 2, 2014
+* Support for primitive types in attribute values
+* Support for separators defined with data attributes
+* Option for `dna.getClone()` to skip sub-clones
+<br><br>
+
 **v0.3.0 (beta)** &mdash; September 24, 2014
 * Shorter data attribute names (`data-dna-click` &rarr; `data-click` )
 * Support for separators, such as "," and "and"
