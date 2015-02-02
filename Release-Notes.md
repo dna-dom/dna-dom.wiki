@@ -1,3 +1,15 @@
+**v0.3.4** &mdash; February 2, 2015
+* ...
+<br><br>
+
+**v0.3.3** &mdash; Decmember 6, 2014
+* ...
+<br><br>
+
+**v0.3.2** &mdash; November 16, 2014
+* ...
+<br><br>
+
 **v0.3.1** &mdash; November 2, 2014
 * Support for primitive types in attribute values
 * Support for separators defined with data attributes
