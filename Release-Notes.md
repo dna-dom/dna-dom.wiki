@@ -1,50 +1,45 @@
 **v0.4.1** &mdash; August 31, 2015
-* Support for input tags inside array loops
+* Support for `input` tags inside array loops
 * Auto-focus with `<input data-on-load=dna.ui.focus>`
 <br><br>
 
 **v0.4.0** &mdash; August 2, 2015
-* ...
-* ...
+* Smart update feature for live editing
 <br><br>
 
 **v0.3.9** &mdash; July 31, 2015
-* ...
-* ...
+* Placeholder feature ([issue #8](https://github.com/dnajs/dna.js/issues/8))
+* Attribute `data-href` to jump to a url
 <br><br>
 
 **v0.3.8** &mdash; March 29, 2015
-* ...
-* ...
+* Panels support for tree structure menu items
 <br><br>
 
 **v0.3.7** &mdash; March 29, 2015
-* ...
-* ...
+* Support for REST loaded templates
 <br><br>
 
 **v0.3.6** &mdash; March 24, 2015
-* ...
-* ...
+* Panels feature (UI tabs)
 <br><br>
 
 **v0.3.5** &mdash; February 17, 2015
 * Transformers!
+* `dna.mutate()` renamed to `dna.refresh()`
 <br><br>
 
 **v0.3.4** &mdash; February 2, 2015
-* ...
-* ...
+* `data-setup` replaced with `data-callback` and `data-on-load`
 <br><br>
 
-**v0.3.3** &mdash; Decmember 6, 2014
-* ...
-* ...
+**v0.3.3** &mdash; December 6, 2014
+* User interaction now live updates data model 
+* Fix for error in getModel(clone) when clone not found
 <br><br>
 
 **v0.3.2** &mdash; November 16, 2014
-* ...
-* ...
+* Support for sibling elements above or below template
 <br><br>
 
 **v0.3.1** &mdash; November 2, 2014
