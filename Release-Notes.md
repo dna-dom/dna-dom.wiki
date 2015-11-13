@@ -1,3 +1,8 @@
+**v0.4.2** &mdash; November 12, 2015
+* Live editing for additional form elements
+* Improved support for HTML5 attributes on input elements
+<br><br>
+
 **v0.4.1** &mdash; August 31, 2015
 * Support for `input` tags inside array loops
 * Auto-focus with `<input data-on-load=dna.ui.focus>`
