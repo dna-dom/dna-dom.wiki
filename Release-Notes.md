@@ -1,3 +1,9 @@
+**v0.4.4** &mdash; September 3, 2016
+<br><br>
+
+**v0.4.3** &mdash; January 15, 2015
+<br><br>
+
 **v0.4.2** &mdash; November 12, 2015
 * Live editing for additional form elements
 * Improved support for HTML5 attributes on input elements
