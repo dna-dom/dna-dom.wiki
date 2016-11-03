@@ -1,3 +1,9 @@
+**v1.0.0** &mdash; November 3, 2016
+<br><br>
+
+**v0.4.5** &mdash; November 2, 2016
+<br><br>
+
 **v0.4.4** &mdash; September 3, 2016
 <br><br>
 
