@@ -1,3 +1,10 @@
+**v1.2.0** &mdash; January 1, 2017
+* Dual license simplified to just MIT
+<br><br>
+
+**v1.1.0** &mdash; November 25, 2016
+<br><br>
+
 **v1.0.0** &mdash; November 3, 2016
 <br><br>
 
