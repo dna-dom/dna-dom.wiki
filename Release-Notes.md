@@ -1,3 +1,10 @@
+**v1.2.2** &mdash; January 29, 2017
+* Support for Node.js module loading ([issue #29](https://github.com/dnajs/dna.js/issues/29)): `var dna = require('dna.js')(window, $);`
+<br><br>
+
+**v1.2.1** &mdash; January 18, 2017
+<br><br>
+
 **v1.2.0** &mdash; January 1, 2017
 * Dual license simplified to just MIT
 <br><br>
