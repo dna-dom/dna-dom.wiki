@@ -1,5 +1,35 @@
+**v1.3.1** &mdash; October 11, 2017
+* `clones` options to clone data multiple times
+* `dna.ui.smoothHeightAnimate()` for container animation
+<br><br>
+
+**v1.3.0** &mdash; August 25, 2017
+<br><br>
+
+**v1.2.9** &mdash; May 28, 2017
+<br><br>
+
+**v1.2.8** &mdash; April 23, 2017
+<br><br>
+
+**v1.2.7** &mdash; April 20, 2017
+<br><br>
+
+**v1.2.6** &mdash; April 17, 2017
+<br><br>
+
+**v1.2.5** &mdash; April 12, 2017
+<br><br>
+
+**v1.2.4** &mdash; April 11, 2017
+<br><br>
+
+**v1.2.3** &mdash; February 18, 2017
+* Support for webpack, see [dnajs-webpack-to-do-app](https://github.com/dnajs/dnajs-webpack-to-do-app)
+<br><br>
+
 **v1.2.2** &mdash; January 29, 2017
-* Support for Node.js module loading ([issue #29](https://github.com/dnajs/dna.js/issues/29)): `var dna = require('dna.js')(window, $);`
+* Support for Node.js module loading ([issue #29](https://github.com/dnajs/dna.js/issues/29)): `const dna = require('dna.js')(window, $);`
 <br><br>
 
 **v1.2.1** &mdash; January 18, 2017
