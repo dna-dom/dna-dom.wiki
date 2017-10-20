@@ -1,27 +1,45 @@
+**v1.3.3** &mdash; TBD, 2017
+* `data-input' attribute support for input event callbacks
+<br><br>
+
+**v1.3.2** &mdash; October 14, 2017
+* Option to control delay for smooth height animation
+<br><br>
+
 **v1.3.1** &mdash; October 11, 2017
 * `clones` options to clone data multiple times
 * `dna.ui.smoothHeightAnimate()` for container animation
 <br><br>
 
 **v1.3.0** &mdash; August 25, 2017
+* `data-href` links now open in same window on iOS
 <br><br>
 
 **v1.2.9** &mdash; May 28, 2017
+* Support for `transform` callback option
+* Auto hide `<select>` if it contains a template
 <br><br>
 
 **v1.2.8** &mdash; April 23, 2017
+* `dna-hide` class to initially hide [containers](http://dnajs.org/docs/#structure-hide)
 <br><br>
 
 **v1.2.7** &mdash; April 20, 2017
+* Component element now passed to event callbacks
+* `dna.cloneSubTemplate()` renamed to `dna.cloneSub()`
 <br><br>
 
 **v1.2.6** &mdash; April 17, 2017
+* Plugin support for sub-cloning
+* More flexible tagging for navigation panels
 <br><br>
 
 **v1.2.5** &mdash; April 12, 2017
+* Fix for drop-down panel selector not remembering user's selection
 <br><br>
 
 **v1.2.4** &mdash; April 11, 2017
+* Support for drop-down panel navigation (issue #39)
 <br><br>
 
 **v1.2.3** &mdash; February 18, 2017
