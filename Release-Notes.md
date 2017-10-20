@@ -1,5 +1,5 @@
 **v1.3.3** &mdash; TBD, 2017
-* `data-input' attribute support for input event callbacks
+* `data-input` attribute support for input event callbacks
 <br><br>
 
 **v1.3.2** &mdash; October 14, 2017
