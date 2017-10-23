@@ -1,5 +1,6 @@
-**v1.3.3** &mdash; TBD, 2017
+**v1.3.3** &mdash; October 22, 2017
 * `data-input` attribute support for input event callbacks
+* `getParams()` renamed to more descriptive `getUrlParams()`
 <br><br>
 
 **v1.3.2** &mdash; October 14, 2017
