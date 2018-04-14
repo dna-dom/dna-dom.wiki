@@ -6,5 +6,6 @@ JavaScript applications.
 
 ## Wiki pages
 * [Release Notes](wiki/Release-Notes)
+* [Coding Style](wiki/Coding-Style)
 
 Project page: [dnajs.org](http://dnajs.org)
