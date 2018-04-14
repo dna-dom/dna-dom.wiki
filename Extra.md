@@ -1,1 +1,0 @@
-[Alternate Site](http://dnajs.com)
