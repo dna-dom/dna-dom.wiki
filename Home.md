@@ -1,10 +1,10 @@
-dna.js Template Cloner
-======================
-**DOM Templating Engine for jQuery**
+# dna.js
+*An uncomplicated user interface library for semantic templates*
 
-See: [dnajs.org](http://dnajs.org)
+dna.js is an easy-to-use UI library for jQuery enabling developers to rapidly build maintainable
+JavaScript applications.
 
-Mailing list: [dnajs-contributors](https://groups.google.com/forum/?fromgroups#!forum/dnajs-contributors)
-
-Pages:
+## Wiki pages
 * [Release Notes](wiki/Release-Notes)
+
+Project page: [dnajs.org](http://dnajs.org)
