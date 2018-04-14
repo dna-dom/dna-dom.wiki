@@ -1,3 +1,19 @@
+**v1.3.8** &mdash; April 15, 2018
+* Support for multiple unwrapped templates ([issue #61](/dnajs/dna.js/issues/61))
+<br><br>
+
+**v1.3.7** &mdash; March 20, 2018
+<br><br>
+
+**v1.3.6** &mdash; March 13, 2018
+<br><br>
+
+**v1.3.5** &mdash; March 6, 2018
+<br><br>
+
+**v1.3.4** &mdash; November 22, 2017
+<br><br>
+
 **v1.3.3** &mdash; October 22, 2017
 * `data-input` attribute support for input event callbacks
 * `getParams()` renamed to more descriptive `getUrlParams()`
@@ -40,15 +56,15 @@
 <br><br>
 
 **v1.2.4** &mdash; April 11, 2017
-* Support for drop-down panel navigation (issue #39)
+* Support for drop-down panel navigation ([issue #39](/dnajs/dna.js/issues/39))
 <br><br>
 
 **v1.2.3** &mdash; February 18, 2017
-* Support for webpack, see [dnajs-webpack-to-do-app](https://github.com/dnajs/dnajs-webpack-to-do-app)
+* Support for webpack, see [dnajs-webpack-to-do-app](/dnajs/dnajs-webpack-to-do-app)
 <br><br>
 
 **v1.2.2** &mdash; January 29, 2017
-* Support for Node.js module loading ([issue #29](https://github.com/dnajs/dna.js/issues/29)): `const dna = require('dna.js')(window, $);`
+* Support for Node.js module loading ([issue #29](/dnajs/dna.js/issues/29)): `const dna = require('dna.js')(window, $);`
 <br><br>
 
 **v1.2.1** &mdash; January 18, 2017
@@ -88,7 +104,7 @@
 <br><br>
 
 **v0.3.9** &mdash; July 31, 2015
-* Placeholder feature ([issue #8](https://github.com/dnajs/dna.js/issues/8))
+* Placeholder feature ([issue #8](/dnajs/dna.js/issues/8))
 * Attribute `data-href` to jump to a url
 <br><br>
 
